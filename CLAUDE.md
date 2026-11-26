@@ -130,7 +130,7 @@ CABIS에 정부 비축 재고(잔량) 자료는 없음(aT 일별 수매·방출 
 
 논문화 작업 시 추가로:
 
-6. `docs/PAPER_SPEC.md` · `docs/OUTLINE.md` · `docs/STYLE_GUIDE.md` — 사양·목차·표기(**전부 미승인 초안**, 2026-10-07)
+6. `docs/WRITING_STANDARD.md` — **원고 문체 기준(2026-11-26). 원고·보고서를 쓰거나 고칠 때 이 문서를 기준으로 삼는다.** 생육(`Desktop\생육`)·저장옵션(`Desktop\논문`) 프로젝트에도 같은 파일을 두었으므로 고치면 세 곳을 함께 고친다. 그다음 `docs/PAPER_SPEC.md` · `docs/OUTLINE.md` · `docs/STYLE_GUIDE.md` — 사양·목차·표기(**전부 미승인 초안**, 2026-10-07)
 7. `docs/PAPER_WRITING_PLAYBOOK.md` — `Desktop\논문`에서 정리한 작성·수정 규칙·절차·프롬프트
 8. 원고 수정 전 `docs/EDIT_CHECKLIST.md`, 집필 전·투고 전 `wiki/risk-audit.md`, 방어 논리는 `wiki/presentation-defense.md`
 9. 검산 `py tools/check_style_rules.py manuscript/main.md`(프로젝트 사전 `tools/style_rules_local.py`), 빌드는 `AGENTS.md` 검증 절의 pandoc 명령
